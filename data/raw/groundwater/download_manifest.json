@@ -1,0 +1,26 @@
+﻿[
+    {
+        "file":  "rajasthan_gw_manual_quarterly_1991_2020.csv",
+        "resource_id":  "1d8fe1ef-e65d-495a-84d3-a92fb546b6c9",
+        "download_url":  "https://nwdp.nwic.gov.in/dataset/80a4d746-34b5-419d-abb3-97ea3ee76085/resource/1d8fe1ef-e65d-495a-84d3-a92fb546b6c9/download/gwl_manual_quarterly_rajasthan-gw_rj_1991_2020.csv",
+        "bytes":  16906423,
+        "sha256":  "7F072E36D8937617EAA04F85EC5251A26D47EF0196CEC689ED2B3BE1236D50B7",
+        "status":  "downloaded_unvalidated"
+    },
+    {
+        "file":  "rajasthan_gw_manual_quarterly_2021_2025.csv",
+        "resource_id":  "7437288d-42bb-4997-bb9b-8b3137632143",
+        "download_url":  "https://nwdp.nwic.gov.in/dataset/80a4d746-34b5-419d-abb3-97ea3ee76085/resource/7437288d-42bb-4997-bb9b-8b3137632143/download/gwl_manual_quarterly_rajasthan_gw_rj_2021_2025.csv",
+        "bytes":  6702678,
+        "sha256":  "29B4DA988251C646DC4D7FE0E781607FEEBF98D69CFFB25D6A228CE2303943A6",
+        "status":  "downloaded_unvalidated"
+    },
+    {
+        "file":  "rajasthan_gw_manual_monthly_2011_2024.csv",
+        "resource_id":  "95139a81-1835-4c43-82b1-d36e9d16b0e4",
+        "download_url":  "https://nwdp.nwic.gov.in/dataset/ad13ff8c-dd96-41ef-a3eb-0df94929f294/resource/95139a81-1835-4c43-82b1-d36e9d16b0e4/download/ground_water_level_manual_quarterly_rajasthan_2011-2024.csv",
+        "bytes":  21180835,
+        "sha256":  "94EFABB3EF2961EBB8C6090601F930CF44CBEE3B266A48318A7B328F9FB2C520",
+        "status":  "downloaded_unvalidated"
+    }
+]

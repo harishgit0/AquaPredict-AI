@@ -1,64 +1,114 @@
 # AquaPredict AI
 
-Groundwater monitoring, decline analysis, prediction integration, and recharge planning for selected locations in Ajmer, Rajasthan (ENIGMA 2.0, Problem EN2-10).
+AquaPredict AI is a web-based groundwater monitoring and analysis platform developed for **ENIGMA 2.0 – Problem EN2-10: Groundwater-Level Decline Prediction & Aquifer Recharge Planner**. The initial pilot focuses on **Ajmer district, Rajasthan**.
 
-## Current implementation
+## Live Application
 
-- Vue 3 and Vite dashboard with API-backed indicators, observation exploration, station mapping, and data-quality analysis.
-- Flask REST API for source observations, monthly well registry, descriptive analysis, and prediction/recharge integration contracts.
-- Deterministic inferred monthly well IDs with explicit identity review flags and isolated well histories.
-- Monthly forecast feasibility audit in `docs/forecast-feasibility.md`.
-- Prediction and recharge results remain pending until a validated model and required spatial data are integrated.
+- **Dashboard:** https://aquapredict-ai-six.vercel.app
+- **Backend API:** https://aquapredict-ai-xf3j.onrender.com
+- **API health:** https://aquapredict-ai-xf3j.onrender.com/api/health
 
-## Data
+## Features
 
-The original groundwater CSVs are intentionally excluded from Git. Download them to `data/raw/groundwater/` with the included PowerShell script:
+- Groundwater dashboard with dataset selection and summary indicators.
+- Historical groundwater observations across monthly and quarterly datasets.
+- Groundwater trend visualisation.
+- Monitoring-station and well mapping with Leaflet.
+- Block-based filtering and observation exploration.
+- Data-quality analysis, including missing values, duplicate records, outlier review flags, coordinate checks, and date coverage.
+- Block- and station-level descriptive analysis.
+- Monthly monitoring-well registry with deterministic inferred well IDs and identity-review flags.
+- Flask REST API serving the dashboard data.
 
-```powershell
-.\download_groundwater.ps1
-```
+## Technology Stack
 
-The application expects these files:
+| Layer | Technologies |
+|---|---|
+| Frontend | Vue.js 3, Vite, JavaScript, Chart.js |
+| Maps | Leaflet |
+| API | Python, Flask, Flask-CORS |
+| Data processing | Pandas |
+| Backend deployment | Render, Gunicorn |
+| Frontend deployment | Vercel |
+| Version control | Git, GitHub |
+
+## Groundwater Data
+
+The application uses three groundwater datasets for Rajasthan, filtered to Ajmer for the pilot dashboard:
 
 - `rajasthan_gw_manual_monthly_2011_2024.csv`
 - `rajasthan_gw_manual_quarterly_1991_2020.csv`
 - `rajasthan_gw_manual_quarterly_2021_2025.csv`
 
-The download script writes a manifest with transfer details. Verify the source data and its schema before using it; the application does not alter the original files.
+The source CSV files are stored in `data/raw/groundwater/`. The repository also includes `download_manifest.json` with dataset download details.
 
-## Run locally (Windows PowerShell)
+## Run Locally
 
-Install backend dependencies into a virtual environment:
+### 1. Backend
+
+From the repository root, create a virtual environment and install dependencies:
 
 ```powershell
 py -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r backend\requirements.txt
 ```
 
-Start the backend from the project root:
+Start the Flask API:
 
 ```powershell
 .\.venv\Scripts\python.exe -m backend.app
 ```
 
-In another terminal, install frontend packages and run Vite:
+The backend runs at `http://127.0.0.1:5000` by default.
+
+### 2. Frontend
+
+Open another terminal:
 
 ```powershell
-Set-Location frontend
-npm.cmd install
-npm.cmd run dev -- --host 127.0.0.1
+cd frontend
+npm install
+npm run dev
 ```
 
-The default local URLs are `http://127.0.0.1:5000` (API) and the Vite URL printed in the terminal (usually `http://localhost:5173`).
+Open the Vite development URL shown in the terminal.
 
-## Tests and build
+## API Endpoints
 
-From the project root:
+| Endpoint | Purpose |
+|---|---|
+| `GET /api/health` | Backend health check |
+| `GET /api/v1/summary` | Dataset summary statistics |
+| `GET /api/v1/observations` | Groundwater observations |
+| `GET /api/v1/stations` | Monitoring station data |
+| `GET /api/v1/data-quality` | Dataset quality indicators |
+| `GET /api/v1/analysis` | Block- and station-level analysis |
+| `GET /api/v1/wells` | Monthly monitoring-well registry |
+
+## Deployment
+
+The production application uses the following architecture:
+
+- **Vercel** hosts the Vue.js frontend.
+- **Render** hosts the Flask API.
+- Vercel rewrites `/api/*` requests to the Render backend, allowing the frontend to use relative API paths.
+
+## Run Tests and Build
+
+From the repository root:
 
 ```powershell
 .\.venv\Scripts\python.exe -m unittest discover -s backend\tests -v
 cd frontend
-npm.cmd run build
+npm run build
 ```
 
-See `docs/model-integration.md` and `docs/well-registry.md` for the teammate model contract and inferred identity methodology. No model accuracy or predicted values are claimed by this project.
+## Project Documentation
+
+Additional implementation details and methodology are available in the `docs/` directory, including:
+
+- `docs/model-integration.md`
+- `docs/well-registry.md`
+- `docs/recharge-data-inventory.md`
+- `docs/recharge-methodology-proposal.md`
+- `docs/spatial-data-validation-report.md`

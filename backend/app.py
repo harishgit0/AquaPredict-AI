@@ -2,6 +2,7 @@
 
 from functools import lru_cache
 import math
+import os
 
 import pandas as pd
 from flask import Flask, jsonify, request
@@ -111,15 +112,15 @@ def observations():
         df = load_data(dataset)
 
         if "block" in request.args and "Block" in df.columns:
-            block = request.args["block"]
+            block = request.args["block"].strip()
             df = df[
                 df["Block"].astype("string").str.contains(
-                    block, case=False, na=False
+                    block, case=False, na=False, regex=False
                 )
             ]
 
         df = df.dropna(subset=["observation_date", "water_level"])
-        df = df.sort_values("observation_date").tail(limit)
+        df = df.sort_values("observation_date", ascending=False).head(limit)
 
         records = []
 
@@ -350,4 +351,5 @@ def recharge_assessment():
 
 
 if __name__ == "__main__":
-    app.run(host="127.0.0.1", port=5000, debug=True)
+    port = int(os.environ.get("AQUAPREDICT_PORT", "5000"))
+    app.run(host="127.0.0.1", port=port, debug=False)

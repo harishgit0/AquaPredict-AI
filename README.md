@@ -38,15 +38,15 @@ py -m venv .venv
 Start the backend from the project root:
 
 ```powershell
-.\.venv\Scripts\python.exe backend\app.py
+.\.venv\Scripts\python.exe -m backend.app
 ```
 
 In another terminal, install frontend packages and run Vite:
 
 ```powershell
-cd frontend
-npm install
-npm run dev
+Set-Location frontend
+npm.cmd install
+npm.cmd run dev -- --host 127.0.0.1
 ```
 
 The default local URLs are `http://127.0.0.1:5000` (API) and the Vite URL printed in the terminal (usually `http://localhost:5173`).
@@ -58,7 +58,7 @@ From the project root:
 ```powershell
 .\.venv\Scripts\python.exe -m unittest discover -s backend\tests -v
 cd frontend
-npm run build
+npm.cmd run build
 ```
 
 See `docs/model-integration.md` and `docs/well-registry.md` for the teammate model contract and inferred identity methodology. No model accuracy or predicted values are claimed by this project.

@@ -75,7 +75,7 @@ onBeforeUnmount(() => chart?.destroy())
     </template>
     <div v-else class="comparison-pending">
       <span class="comparison-symbol">↗</span>
-      <span><strong>Actual vs predicted comparison is ready for model integration.</strong><small>No forecast is displayed until a validated model response is available.</small></span>
+      <span><strong>Comparison is unavailable while inference remains unvalidated.</strong><small>No forecast values or comparison chart are displayed.</small></span>
     </div>
   </section>
 </template>

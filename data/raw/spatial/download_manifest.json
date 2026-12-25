@@ -1,0 +1,166 @@
+{
+  "manifest_version": 1,
+  "generated_on": "2026-12-18",
+  "area_of_interest": "Ajmer district pilot, Rajasthan, India",
+  "acquisition_status": "no_datasets_downloaded",
+  "source_files_are_immutable": true,
+  "downloaded_files": [],
+  "pending_sources": [
+    {
+      "id": "copernicus_dem_glo30",
+      "theme": "dem",
+      "provider": "Copernicus Data Space Ecosystem / ESA",
+      "source_url": "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM",
+      "product": "GLO-30 DGED or DTED; exact Ajmer-intersecting tile IDs not yet identified",
+      "known_metadata": {
+        "coverage": "global",
+        "nominal_resolution": "30 m",
+        "tile_extent": "1 degree x 1 degree",
+        "format": ["GeoTIFF", "DTED"],
+        "horizontal_crs": "WGS84, EPSG:4326 (DGED/DTED)",
+        "vertical_crs": "EGM2008, EPSG:3855",
+        "acquisition_period": "2011-2015",
+        "latest_listed_release": "2024_1, July 2024",
+        "license": "free license; required source attribution applies"
+      },
+      "exact_download_size_bytes": null,
+      "status": "approval_gate_size_and_tile_selection",
+      "proposed_storage_path": "data/raw/spatial/dem/cop-dem-glo30/",
+      "downloaded_on": null,
+      "sha256": null,
+      "validation": "not_downloaded"
+    },
+    {
+      "id": "gsi_ngdr_geology_ajmer",
+      "theme": "geology_lithology",
+      "provider": "Geological Survey of India / National Geoscience Data Repository",
+      "source_url": "https://geodataindia.gov.in/guestuser?geosmart=1",
+      "product": "Ajmer geology layer not yet identified; NGDR exposes geology layer groups",
+      "known_metadata": {
+        "coverage": "Ajmer coverage of a specific downloadable layer not verified",
+        "format": null,
+        "crs": null,
+        "scale": null,
+        "version_or_date": null,
+        "license": "subject to GSI data policy and NGDR terms; exact product terms must be checked"
+      },
+      "exact_download_size_bytes": null,
+      "status": "awaiting_product_metadata_and_access_terms",
+      "proposed_storage_path": "data/raw/spatial/geology/",
+      "downloaded_on": null,
+      "sha256": null,
+      "validation": "not_downloaded"
+    },
+    {
+      "id": "nrsc_bhuvan_geomorphology_50k",
+      "theme": "geomorphology",
+      "provider": "National Remote Sensing Centre / ISRO",
+      "source_url": "https://bhuvan-app1.nrsc.gov.in/2dresources/bhuvanstore2.php",
+      "product": "Geomorphology 1:50,000, 2005-06; Bhuvan store lists metadata and WMS/WMTS, not a confirmed Ajmer analysis-ready download",
+      "known_metadata": {
+        "coverage": "Rajasthan theme listed; Ajmer analysis package not verified",
+        "scale": "1:50,000",
+        "date": "2005-06",
+        "format": null,
+        "crs": null,
+        "license": "confirm NRSC product terms; technical document notes commercial/IP restrictions"
+      },
+      "exact_download_size_bytes": null,
+      "status": "awaiting_analysis_package_and_terms",
+      "proposed_storage_path": "data/raw/spatial/geomorphology/",
+      "downloaded_on": null,
+      "sha256": null,
+      "validation": "not_downloaded"
+    },
+    {
+      "id": "icar_nbsslup_ajmer_soil_dsis_50k",
+      "theme": "soil_type_texture",
+      "provider": "ICAR-NBSS&LUP",
+      "source_url": "https://icar-nbsslup.org.in/remote-sensing-application-rsa/",
+      "product": "Ajmer district is listed among districts digitized into a 1:50,000 District Soil Information System; current downloadable package not verified",
+      "known_metadata": {
+        "coverage": "Ajmer district development of DSIS documented",
+        "scale": "1:50,000",
+        "format": null,
+        "crs": null,
+        "version_or_date": null,
+        "license": "exact product reuse terms must be confirmed"
+      },
+      "exact_download_size_bytes": null,
+      "status": "awaiting_portal_package_metadata_and_terms",
+      "proposed_storage_path": "data/raw/spatial/soil/",
+      "downloaded_on": null,
+      "sha256": null,
+      "validation": "not_downloaded"
+    },
+    {
+      "id": "ogd_hydrological_boundaries_india",
+      "theme": "drainage_watershed",
+      "provider": "Ministry of Jal Shakti / Department of Water Resources / National Water Informatics Centre",
+      "source_url": "https://data.gov.in/catalog/hydrological-boundaries",
+      "product": "India basin, sub-basin, and watershed boundary shapefiles in ZIP",
+      "known_metadata": {
+        "coverage": "India; exact Ajmer intersecting features not inspected",
+        "format": "ZIP containing shapefiles (catalog description)",
+        "published_on": "2022-09-28",
+        "updated_on": "2022-09-28",
+        "crs": null,
+        "scale": null,
+        "license": "catalog lists release under NDSAP; verify record terms and attribution"
+      },
+      "exact_download_size_bytes": null,
+      "catalog_size_as_reported": "16 MB; exact archive Content-Length not fetched",
+      "status": "approval_required_before_download",
+      "proposed_storage_path": "data/raw/spatial/hydrology/ogd_hydrological_boundaries.zip",
+      "downloaded_on": null,
+      "sha256": null,
+      "validation": "not_downloaded"
+    },
+    {
+      "id": "imd_daily_rainfall_025deg_netcdf",
+      "theme": "historical_rainfall",
+      "provider": "India Meteorological Department, Climate Research and Services, Pune",
+      "source_url": "https://imdpune.gov.in/cmpg/Griddata/Rainfall_25_NetCDF.html",
+      "product": "Daily 0.25-degree gridded rainfall, annual NetCDF files; selected year pending",
+      "known_metadata": {
+        "coverage": "India grid, 135 x 129 points; Ajmer cell intersection not yet checked against district boundary",
+        "period": "1901-2024",
+        "resolution": "0.25 degree x 0.25 degree",
+        "unit": "mm",
+        "format": "NetCDF annual file",
+        "crs": null,
+        "license": "redistribution terms not explicit on the product page; confirm with IMD",
+        "citation": "Pai et al. (2014) as requested on IMD product page"
+      },
+      "exact_download_size_bytes": null,
+      "estimated_uncompressed_float32_payload_bytes": {
+        "non_leap_year": 25425900,
+        "leap_year": 25495560
+      },
+      "status": "approval_gate_exact_size_and_terms",
+      "proposed_storage_path": "data/raw/spatial/rainfall/imd_0p25_daily/",
+      "downloaded_on": null,
+      "sha256": null,
+      "validation": "not_downloaded"
+    },
+    {
+      "id": "derived_slope_from_validated_dem",
+      "theme": "slope",
+      "provider": "AquaPredict-derived from approved source DEM",
+      "source_url": null,
+      "product": "Not an independent source layer; derive only after DEM approval and validation",
+      "known_metadata": {
+        "format": null,
+        "crs": null,
+        "resolution": null,
+        "algorithm": null
+      },
+      "exact_download_size_bytes": null,
+      "status": "not_started",
+      "proposed_storage_path": "data/processed/spatial/terrain/",
+      "downloaded_on": null,
+      "sha256": null,
+      "validation": "not_started"
+    }
+  ]
+}

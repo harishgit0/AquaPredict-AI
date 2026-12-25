@@ -17,8 +17,7 @@ frontend/dist/
 *.sqlite3
 *.db
 
-# Downloaded raw source data stays local; use download_groundwater.ps1
-data/raw/groundwater/*.csv
+
 
 # Teammate ML research package (keep local; not required for current deployment)
 

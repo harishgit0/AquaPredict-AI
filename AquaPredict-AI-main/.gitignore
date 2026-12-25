@@ -1,0 +1,25 @@
+
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+data/raw/
+data/processed/
+
+models/*.pkl
+models/*.joblib
+
+.env
+
+# Secrets and local configuration
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Logs and temporary files
+*.log
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/

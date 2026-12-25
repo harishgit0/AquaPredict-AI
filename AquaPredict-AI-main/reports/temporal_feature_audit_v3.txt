@@ -1,0 +1,63 @@
+AQUAPREDICT AI - TEMPORAL FEATURE ENGINEERING V3
+============================================================
+Input dataset: C:\Users\HP\Downloads\AquaPredict_AI\data\processed\ajmer_monthly_curated_v3.csv
+Original curated records: 9011
+Records eligible for temporal processing: 9001
+Excluded records: 10
+Unique provisional wells: 476
+Duplicate well-date records: 0
+
+FEATURE DATASET
+----------------------------------------
+Total feature rows: 15629
+Unique wells represented: 471
+Feature columns: 30
+
+HORIZON SUMMARY
+----------------------------------------
+               Samples  Unique_Wells  Mean_Horizon_Days  Min_Horizon_Days  Max_Horizon_Days
+Horizon_Steps                                                                              
+1                 8050           471             190.13               164              2922
+2                 7579           469             378.06               365              3124
+
+BLOCK SUMMARY
+----------------------------------------
+             Samples  Unique_Wells
+Block                             
+AJMER RURAL     2007            63
+MASUDA          1762            52
+JAWAJA          1749            53
+SILORA          1496            44
+ARAIN           1427            37
+SARWAR          1409            37
+BHINAY          1376            36
+PEESANGAN       1313            49
+KEKRI           1123            39
+SRINAGAR        1046            38
+SAWAR            921            23
+
+TARGET INFORMATION
+----------------------------------------
+Target: Water Level
+Target unit: Not confirmed
+Horizon 1: Next available observation
+Horizon 2: Second next available observation
+No fixed monthly interval assumed.
+
+LEAKAGE PREVENTION
+----------------------------------------
+Historical features use observations up to Origin_Date only.
+Target_Date and Target_Water_Level are output labels.
+Future observations are not used to construct input features.
+Missing lag features are retained as NaN.
+No global imputation or normalization was performed.
+
+IDENTITY AND STANDARDIZATION NOTES
+----------------------------------------
+Provisional well IDs are inherited from the v3 curated dataset.
+Block labels use the v3 standardized block names.
+Unresolved well identities are excluded.
+Coordinate uniqueness is not assumed to prove station identity.
+
+OUTPUT FILE
+C:\Users\HP\Downloads\AquaPredict_AI\data\processed\ajmer_temporal_features_v3.csv

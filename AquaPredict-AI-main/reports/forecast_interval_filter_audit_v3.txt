@@ -1,0 +1,35 @@
+AQUAPREDICT AI - FORECAST INTERVAL FILTER AUDIT V3
+============================================================
+Input file: C:\Users\HP\Downloads\AquaPredict_AI\data\processed\ajmer_temporal_features_v3.csv
+Original feature samples: 15629
+Filtered feature samples: 15161
+Excluded feature samples: 468
+
+FILTER RULES
+----------------------------------------
+Horizon 1: maximum 250 days
+Horizon 2: maximum 400 days
+
+HORIZON FILTER SUMMARY
+----------------------------------------
+ Horizon_Steps  Original_Samples  Maximum_Allowed_Days  Retained_Samples  Excluded_Samples  Retained_Wells
+             1              8050                   250              7865               185             470
+             2              7579                   400              7296               283             468
+
+RETAINED HORIZON STATISTICS
+----------------------------------------
+               Samples  Unique_Wells  Mean_Days  Median_Days  Minimum_Days  Maximum_Days
+Horizon_Steps                                                                           
+1                 7865           470     182.57        164.0           164           202
+2                 7296           468     365.29        365.0           365           366
+
+IMPORTANT
+----------------------------------------
+Original observations have not been deleted.
+Only forecasting samples with excessive target intervals
+have been excluded from this filtered experiment.
+The thresholds reflect observed sampling cadence.
+They do not establish a confirmed measurement unit.
+
+OUTPUT FILE
+C:\Users\HP\Downloads\AquaPredict_AI\data\processed\ajmer_temporal_features_v3_filtered.csv

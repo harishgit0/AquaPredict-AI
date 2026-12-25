@@ -1,0 +1,65 @@
+AQUAPREDICT AI - CHRONOLOGICAL SPLIT AUDIT
+=================================================================
+Split strategy: chronological by unique Target_Date
+Training ratio: 70%
+Validation ratio: 15%
+Testing ratio: remaining dates
+
+
+=================================================================
+HORIZON 1
+=================================================================
+Unique target dates: 26
+
+TRAINING
+Samples: 5065
+Wells: 371
+Target date range: 2012-05-30 to 2020-11-10
+
+VALIDATION
+Samples: 1068
+Wells: 367
+Target date range: 2021-05-30 to 2022-05-30
+
+TESTING
+Samples: 1732
+Wells: 414
+Target date range: 2022-11-10 to 2024-11-10
+
+CHRONOLOGICAL VALIDATION: PASSED
+Training max target date < validation min target date: True
+Validation max target date < testing min target date: True
+
+=================================================================
+HORIZON 2
+=================================================================
+Unique target dates: 25
+
+TRAINING
+Samples: 4617
+Wells: 356
+Target date range: 2012-11-10 to 2020-11-10
+
+VALIDATION
+Samples: 1034
+Wells: 362
+Target date range: 2021-05-30 to 2022-05-30
+
+TESTING
+Samples: 1645
+Wells: 413
+Target date range: 2022-11-10 to 2024-11-10
+
+CHRONOLOGICAL VALIDATION: PASSED
+Training max target date < validation min target date: True
+Validation max target date < testing min target date: True
+
+=================================================================
+OVERALL SUMMARY
+=================================================================
+Total filtered samples: 15161
+Total split samples: 15161
+Total unique wells: 470
+
+Files saved:
+C:\Users\HP\Downloads\AquaPredict_AI\data\processed\splits\all_horizons_temporal_splits.csv

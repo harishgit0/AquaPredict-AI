@@ -1,0 +1,47 @@
+AQUAPREDICT AI - MONTHLY DATA PREPARATION AUDIT
+============================================================
+Ajmer records: 9011
+Original missing well types: 796
+
+RECOVERY SUMMARY
+----------------------------------------
+Strict historical matches: 727
+Block alias recoveries: 53
+Provisional depth-change recoveries: 4
+Provisional Ramgarh recoveries: 2
+Total recovered: 786
+Remaining missing well types: 10
+
+DATA QUALITY CHECKS
+----------------------------------------
+Unique provisional well IDs: 476
+Duplicate well-date rows: 0
+Missing dates: 0
+Missing latitude: 0
+Missing longitude: 0
+Missing Water Level: 0
+
+WELL TYPE PROVENANCE
+----------------------------------------
+observed_in_source: 8215
+historical_coordinate_metadata_match: 727
+historical_match_block_alias_normalized: 53
+unresolved_missing_or_unmatched_historical_record: 8
+provisional_historical_type_depth_change: 4
+unresolved_multiple_historical_well_types: 2
+provisional_ramgarh_nearby_coordinate_match: 2
+
+RECONCILED WELL TYPE COUNTS
+----------------------------------------
+DW: 6485
+PZ: 2071
+PZ NHP: 173
+DUG: 138
+PZ ATAL: 134
+UNRESOLVED: 10
+
+OUTPUT FILE
+C:\Users\HP\Downloads\AquaPredict_AI\data\processed\ajmer_monthly_curated_v2.csv
+
+NOTE
+Recovered well types are inferred from historical metadata. Provisional recoveries are explicitly identified in provenance.

@@ -1,0 +1,56 @@
+AQUAPREDICT AI - MONTHLY DATA PREPARATION AUDIT
+======================================================================
+Ajmer records: 9011
+Original missing well types: 796
+Recovered using exact historical matches: 727
+Recovered provisionally for Ramgarh: 2
+Total recovered: 729
+Remaining missing well types: 67
+Unique provisional well IDs: 476
+Duplicate well-date combinations: 0
+Missing dates: 0
+Missing latitude: 0
+Missing longitude: 0
+Missing Water Level: 0
+
+RECOVERY DIAGNOSTICS
+----------------------------------------------------------------------
+Ambiguous historical coordinates: 2
+Metadata mismatches: 57
+No exact historical coordinate match: 10
+
+WELL TYPE PROVENANCE
+----------------------------------------------------------------------
+well_type_source
+observed_in_source                             8215
+historical_coordinate_metadata_match            727
+unresolved_metadata_mismatch                     57
+unresolved_missing_in_source                      8
+unresolved_multiple_historical_well_types         2
+provisional_ramgarh_nearby_coordinate_match       2
+
+RECONCILED WELL TYPE COUNTS
+----------------------------------------------------------------------
+Type_of_Well_reconciled
+DW         6446
+PZ         2059
+PZ NHP      167
+DUG         138
+PZ ATAL     134
+<NA>         67
+
+OBSERVATION DATE RANGE
+----------------------------------------------------------------------
+Start: 2011-05-30 00:00:00
+End: 2024-11-10 00:00:00
+Unique dates: 28
+
+IMPORTANT DATA NOTES
+----------------------------------------------------------------------
+Original Water Level and Depth_bgl values were not modified.
+Missing well types were not filled using nearest-neighbour guesses.
+Historical recoveries are labelled with their provenance.
+Ramgarh recovery is provisional, based on nearby coordinates and metadata.
+Unresolved well types remain missing.
+Well IDs are provisional, not official monitoring-station IDs.
+No forecasting model has been trained.

@@ -1,0 +1,11 @@
+AQUAPREDICT AI - XGBOOST VALIDATION REPORT
+=================================================================
+
+Training: chronological training split
+Evaluation: chronological validation split
+Test data: NOT used
+Target: Target_Water_Level
+
+ Horizon  Samples  Features  Best_Iteration  XGBoost_MAE  XGBoost_RMSE  XGBoost_R2  Persistence_MAE  Persistence_RMSE  Persistence_R2  MAE_Improvement_Percent
+       1     1068       350             388     2.718281      3.963741    0.853159         4.786470          6.380845        0.619466                43.209061
+       2     1034       339             181     3.061611      4.421863    0.819206         2.482998          3.828452        0.864475               -23.303000

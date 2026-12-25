@@ -1,0 +1,3 @@
+source_index,Date,Village,Block,Latitude,Longitude,Hyd_Formation,Depth_bgl,Historical_Type,Historical_Villages,Historical_Blocks,Historical_Formations,Historical_Depths,Historical_Record_Count,Historical_Type_Count,Village_Match,Block_Match,Formation_Match,Depth_Match,classification
+1926,2024-05-30,DANTRI,ARAIN,26.605958,74.705339,GNEISS,90.0,"DW, PZ","DANTRI, PHARKIYA","ARAIN, KEKRI",GNEISS,"9.8, 90",37,2,True,True,True,True,AMBIGUOUS_MULTIPLE_HISTORICAL_TYPES
+1956,2024-11-10,DANTRI,ARAIN,26.605958,74.705339,GNEISS,90.0,"DW, PZ","DANTRI, PHARKIYA","ARAIN, KEKRI",GNEISS,"9.8, 90",37,2,True,True,True,True,AMBIGUOUS_MULTIPLE_HISTORICAL_TYPES

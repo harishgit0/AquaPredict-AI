@@ -1,0 +1,53 @@
+AQUAPREDICT AI - DATA INSPECTION
+Starting dataset inspection...
+
+=================================================================
+DATASET: quarterly_1991_2020
+=================================================================
+Total Rajasthan records: 124,350
+Ajmer records: 6,017
+Columns: 21
+Duplicate rows: 0
+Missing groundwater measurements: 14,606
+Ajmer missing measurements: 93
+Ajmer observation period: 2011-05-01 12:00:00 to 2020-11-01 12:00:00
+Ajmer valid groundwater observations: 5,924
+Ajmer average measurement: 11.52 metres
+Ajmer minimum measurement: 0.05 metres
+Ajmer maximum measurement: 95.87 metres
+Saved: data/processed/ajmer_quarterly_1991_2020.csv
+
+=================================================================
+DATASET: quarterly_2021_2025
+=================================================================
+Total Rajasthan records: 50,242
+Ajmer records: 2,626
+Columns: 21
+Duplicate rows: 0
+Missing groundwater measurements: 5,562
+Ajmer missing measurements: 24
+Ajmer observation period: 2021-05-01 12:00:00 to 2024-05-01 08:00:00
+Ajmer valid groundwater observations: 2,602
+Ajmer average measurement: 12.67 metres
+Ajmer minimum measurement: 0.10 metres
+Ajmer maximum measurement: 77.90 metres
+Saved: data/processed/ajmer_quarterly_2021_2025.csv
+
+=================================================================
+DATASET: monthly_2011_2024
+=================================================================
+Total Rajasthan records: 162,144
+Ajmer records: 9,011
+Columns: 15
+Duplicate rows: 4
+Missing groundwater measurements: 0
+Ajmer missing measurements: 0
+Ajmer observation period: 2011-05-30 00:00:00 to 2024-11-10 00:00:00
+Ajmer valid groundwater observations: 9,011
+Ajmer average measurement: 11.52 metres
+Ajmer minimum measurement: 0.05 metres
+Ajmer maximum measurement: 95.87 metres
+Saved: data/processed/ajmer_monthly_2011_2024.csv
+
+Combined quarterly Ajmer dataset saved.
+Combined Ajmer records: 8,643

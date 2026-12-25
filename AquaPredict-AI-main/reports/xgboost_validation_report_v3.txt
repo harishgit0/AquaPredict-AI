@@ -1,0 +1,22 @@
+AQUAPREDICT AI - XGBOOST VALIDATION REPORT V3
+=================================================================
+
+XGBoost version: 3.4.1
+Dataset: standardized v3 temporal features
+Training: chronological training split
+Evaluation: chronological validation split
+Test data: NOT used
+Target: Target_Water_Level
+
+Model configuration:
+{'learning_rate': 0.03, 'max_depth': 5, 'min_child_weight': 5, 'subsample': 0.8, 'colsample_bytree': 0.8, 'reg_lambda': 5.0, 'seed': 42, 'early_stopping_rounds': 50, 'num_boost_round': 1500}
+
+ Horizon  Samples  Features  Best_Iteration  XGBoost_MAE  XGBoost_RMSE  XGBoost_R2  Persistence_MAE  Persistence_RMSE  Persistence_R2  MAE_Improvement_Percent
+       1     1068       347             267     2.717685      3.964762    0.853083         4.786470          6.380845        0.619466                43.221528
+       2     1034       336             230     3.075512      4.403690    0.820689         2.482998          3.828452        0.864475               -23.862826
+
+OUTPUT MODEL DIRECTORY
+C:\Users\HP\Downloads\AquaPredict_AI\models\v3
+
+OUTPUT PREDICTION DIRECTORY
+C:\Users\HP\Downloads\AquaPredict_AI\data\processed\predictions_v3
